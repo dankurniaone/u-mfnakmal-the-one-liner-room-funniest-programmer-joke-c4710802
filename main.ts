@@ -5,7 +5,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const JOKE =
-  "The legacy service has 400,000 users and its last commit was in 2019. I deleted one comma. It pages me now.";
+  "My on-call phone rang at 03:12. It was the service I decommissioned in March, asking for its password back.";
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 const outFile = `${outDir}/entry.txt`;
